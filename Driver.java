@@ -6,10 +6,12 @@ public class Driver {
 		System.out.println(p.evaluate(3));
 
 		double[] c1 = { 6, 0, 0, 5 };
-		Polynomial p1 = new Polynomial(c1);
+		int[] power1 = { 0, 1, 2, 3, 4 };
+		Polynomial p1 = new Polynomial(c1, power1);
 
 		double[] c2 = { 0, -2, 0, 0, -9 };
-		Polynomial p2 = new Polynomial(c2);
+		int[] power2 = { 0, 1, 2, 3, 4, 5 };
+		Polynomial p2 = new Polynomial(c2, power2);
 
 		Polynomial s = p1.add(p2);
 
